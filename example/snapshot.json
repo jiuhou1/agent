@@ -1,0 +1,13 @@
+{
+  "_comment": "页面快照格式说明:\n  url:  页面地址\n  title: 页面标题\n  refs:  元素引用字典\n    key:   元素唯一ID\n    value: { role(角色), name(名称), selector(选择器) }\n    role可选值: button(按钮) | textbox(输入框) | link(链接) | status(状态) | heading(标题)",
+
+  "url": "http://test.com/user",
+  "title": "用户管理页面",
+  "refs": {
+    "e1": {"role": "button",  "name": "新增",   "selector": "#addBtn"},
+    "e2": {"role": "textbox", "name": "用户名", "selector": "#username"},
+    "e3": {"role": "textbox", "name": "邮箱",   "selector": "#email"},
+    "e4": {"role": "button",  "name": "保存",   "selector": "#saveBtn"},
+    "e5": {"role": "heading", "name": "页面标题", "selector": "h1"}
+  }
+}

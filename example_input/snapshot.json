@@ -1,0 +1,24 @@
+{
+  "_comment": "══════════════════════════════════════════════════════════════════\n  页面快照 — 描述页面上的所有可交互元素\n  ═══════════════════════════════════════════════════════════════════════════\n  url:   页面地址（用于导航和页面分组）\n  title: 页面标题（用于日志和报告）\n  refs:  元素引用字典\n    key:   元素唯一标识（如 e1, e2, static_5）\n    value: 元素信息对象\n      role:     元素角色 — button(按钮) | textbox(输入框) | link(链接) |\n                checkbox(复选框) | select(下拉框) | image(图片) |\n                heading(标题) | status(状态提示) | generic(通用)\n      name:     元素名称（用于匹配测试用例中的描述文字）\n      selector: CSS/XPath 选择器（用于运行时定位元素）\n      source:   来源 — dynamic(动态快照) | static(静态分析)（可选）\n  ═══════════════════════════════════════════════════════════════════════",
+
+  "url": "http://testapp.com/users",
+  "title": "用户管理页面",
+
+  "refs": {
+    "e1": {
+      "role": "button",         "name": "新增",           "selector": "#addBtn"
+    },
+    "e2": {
+      "role": "textbox",        "name": "用户名",         "selector": "#username"
+    },
+    "e3": {
+      "role": "textbox",        "name": "邮箱",           "selector": "#email"
+    },
+    "e4": {
+      "role": "button",         "name": "保存",           "selector": "#saveBtn"
+    },
+    "e5": {
+      "role": "status",         "name": "保存成功",       "selector": ".toast-success"
+    }
+  }
+}
